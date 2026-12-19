@@ -1,7 +1,10 @@
-## Hey there 👋
+## hey 👋
 
-I build web apps and browser tools with **JavaScript, TypeScript and Vue**. I like tracking down the kind of bug that only shows up when you click twice or the network gets slow. My favorite part is turning it into a test I can run again.
+I’ll happily spend three hours automating a five-minute task.<br>
+In my defense, I might have to do it twice.
 
-Lately I’ve been exploring **Rust and Linux**, learning how to automate deployments and use logs and metrics to figure out what went wrong.
+I’m getting into DevOps because I like figuring out how things work, why they stopped working, and what I changed ten minutes ago.
 
-Outside of coding, I’m usually tinkering with PC hardware, editing a video or chasing another half a second on the sim racing track.
+I’m also into PC hardware, sim racing and video editing. The last two go surprisingly well together.
+
+<sub>According to my highlight reel, I’ve never missed a braking point.</sub>
